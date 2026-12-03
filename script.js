@@ -17,17 +17,17 @@ $(document).ready(function () {
         $gameInput[0].reportValidity();
     }
 
-    // Tarkistetaan syöte
+    // Tarkistaa syötteen
     $gameInput.on("change", validator);
 
-    // Lisätään peli
+    // Lisätää pelin
     $gameForm.on("submit", function (event) {
 
         event.preventDefault();
 
         const game = $gameInput.val().trim();
 
-        // Estää tyhjän pelin lisäämisen
+        // Estää syötteen jossa ei ole mitään kirjoitettu
         if (game.length <= 0) {
             validator();
             return;
@@ -44,9 +44,7 @@ $(document).ready(function () {
             class: "form-check-input"
         });
 
-        const $tdCheckbox = $("<td>")
-            .addClass("text-center")
-            .append($checkbox);
+        const $tdCheckbox = $("<td>").addClass("text-center").append($checkbox);
 
         $checkbox.on("change", function () {
 
@@ -69,20 +67,22 @@ $(document).ready(function () {
             $tr.remove();
         });
 
-        const $tdDelete = $("<td>")
-            .addClass("text-center")
-            .append($deleteButton);
+        const $tdDelete = $("<td>").addClass("text-center").append($deleteButton);
 
         $deleteButton.on("click", function () {
             $tr.remove();
         });
 
+        // Lisää elementit riville
         $tr.append($tdGame, $tdCheckbox, $tdDelete);
 
+        // Lisää rivin taulukkoon
         $gameTableBody.append($tr);
 
+        // Tyhjeentää input
         $gameInput.val("");
 
+        // Nollaa validointi
         $gameInput[0].setCustomValidity("");
 
     });

@@ -1,58 +1,44 @@
-# Projekti_3
+# To Play List (JS Kirjasto Versio)
 
-**Tekijä(t):** Kirjoita tähän oma nimesi / tekijöiden nimet
+**Tekijä: Jere Peltonen**
 
 ## Projektisuunnitelma
 
 ### Projektin idea
 
-Kuvaile lyhyesti, mitä sovelluksesi tekee ja kenelle se on tarkoitettu.
+Valitsin projekti ideaksi tehdä To do list sivun, mutta tekee sen pelaajille jotka pystyvät merkkaamaan mitä pelejä on pelannut.
 
 ### Suunnitellut toiminnot
 
-Listaa vähintään kolme sovellukseesi suunniteltua toimintoa:
-
-- Toiminto 1
-- Toiminto 2
-- Toiminto 3
-
-### Rautalankamalli / luonnos
-
-Lisää tähän kuva käsin piirtämästäsi tai digitaalisesti tehdystä sovelluksen luonnoksesta. Luonnoksessa tulee näkyä sovelluksen pääasiallinen näkymä ja tärkeimmät elementit.
-
-Esimerkki kuvan lisäämisestä:
-
-![Rautalankamalli](img/wireframe.png)
+- Pystyy lisäämään taulukkoon pelin
+- Pelin voi poistaa taulukosta
+- Pelin voi merkata pelatuksi jolloin line-through lisätään tekstin päälle.
+- Sivu tallentaa käyttäjän sisällön localstoragen avulla?
 
 ## Verkkolinkit
 
-- **Julkaistu sovellus:** [Lisää tähän GitHub Pages -osoite](https://yourusername.github.io/your-repository/)
-- **GitHub-repositorio:** [Lisää tähän repositorion osoite](https://github.com/yourusername/your-repository)
-- **Projektin videoesittely:** [Lisää tähän videon osoite](https://example.com/)
+- **Julkaistu sovellus:** [To Play List](https://jerejpeltonen21.github.io/Projekti_1_DOM_Skriptaus/)
+- **GitHub-repositorio:** [Projekti_1_DOM_Skriptaus](https://github.com/JereJPeltonen21/Projekti_1_DOM_Skriptaus)
+- **Projektin videoesittely:** [To Play List Projekti esitys](https://youtu.be/opJXUjfQ5bg)
 
 ## Tietoja sovelluksesta
 
-**[Projektin nimi]** on verkkosovellus, joka ...
-
-Kuvaile lyhyesti sovelluksen tarkoitus ja tärkeimmät toiminnot.
+**[To Play List]** on verkkosovellus, jolla voi lisätä listalle pelejä, pelit voi joko merkata pelatuksi tai poistaa listalta.
 
 ## Teknologiat
 
-Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
-
 - HTML – sivun rakenne
-- CSS – ulkoasu ja asettelu
-- JavaScript – toiminnallisuus, DOM-skriptaus ja lomakkeiden validointi
-- localStorage – tietojen tallentaminen selaimeen, jos käytit sitä
+- CSS/Bootstrap – ulkoasu ja asettelu
+- JavaScript/Jquery – toiminnallisuus, DOM-skriptaus ja lomakkeiden validointi
 
 ## Sovelluksen käyttö
 
 Kirjoita lyhyet käyttöohjeet sovellukselle.
 
 1. Avaa julkaistu sovellus yllä olevasta linkistä.
-2. Täytä lomakkeen kentät.
-3. Lisää, muokkaa, poista tai merkitse kohteita tehdyiksi.
-4. Päivitä sivu ja tarkista, säilyvätkö tiedot selaimessa, jos käytit localStoragea.
+2. Täytä lomakkeen kenttä.
+3. Lisää, poista tai merkitse kohteita tehdyiksi.
+4. Päivitä sivu ja tarkista, säilyvätkö tiedot selaimessa, jos käytit localStoragea?
 
 ## Sovelluksen käynnistäminen paikallisesti
 
@@ -60,52 +46,37 @@ Kirjoita lyhyet käyttöohjeet sovellukselle.
 2. Avaa projektikansio.
 3. Avaa `index.html` selaimessa.
 
-## Kuvakaappaukset
+## Kuvakaappaus
 
-Lisää tähän vähintään yksi kuvakaappaus toimivasta sovelluksestasi.
-
-Esimerkki kuvan lisäämisestä:
-
-![Kuvakaappaus sovelluksesta](img/screenshot.png)
+![Kuvakaappaus sovelluksesta](ToPlayList.png)
 
 ## Tunnetut virheet / puutteet
 
-Kerro, jos sovelluksessa on tunnettuja virheitä, puuttuvia toimintoja tai muita rajoituksia.
+Tällä hetkellä kun kirjoitan tän, sovelluksesta puuttuu localstorage jonka avulla sovellus tallentaa käyttäjän lisäämät tiedot ja säilyy vaikka sivun sammuttaa tai päivittää, jos localstorage on saatu lisättyä niin tämä teksti poistetaan.
 
-Jos tunnettuja virheitä ei ole, kirjoita: **Ei tunnettuja virheitä.**
-
-## Työn jakautuminen
-
-*Täytä tämä osio vain, jos teit projektin parityönä.*
-
-Kuvaile, miten työ jakautui ja miten yhteistyö sujui.
-
-- Tekijä 1: ...
-- Tekijä 2: ...
+**Ei tunnettuja virheitä.**
 
 ## Oma arvio ja oppimisen reflektointi
 
-Pohdi työtäsi ja oppimisprosessiasi.
-
 - Missä onnistuin?
+  - Sanoisin että onnistuin tekemään sivusto hyvin mielyttävän tyyleillä ja hyvin simppelin.
+
 - Mikä oli haastavaa?
+  - Isoin haaste mitä tuli oli saada validator toimimaan, jos lomakkeeseen kirjoitti tyhjää niin se joskus lähetti tyhjän rivin taulukkoon tai laittoi viestin että kirjoita jotain noin 2-3 klikkauksen jälkeen, lopulta insinööri kaveri löysi ratkaisun ja auttoi sen lisäämisessä.
 - Mitä parantaisin, jos aikaa olisi enemmän?
+  -
 - Mitä opin HTML:stä, CSS:stä, JavaScriptistä ja DOM-skriptauksesta?
-- Mikä jäi epäselväksi tai mistä haluaisin oppia lisää?
-- Oma arvio projektista: **xx/10 pistettä**
+  - Pääsin tässä kunnolla oppimaan Jquery ja muuttamalla normaali DOM scripti siihen muotoon oli kiinnostavaa tehdä, ja boostrap teki sivusta mobiili käytettävän ilman että tarvitsisi lisätä ylimääräisiä tyylejä sitä varten.
+
+- Mitä lisäisin, jos aikaa olisi enemmän?
+
+
+- Oma arvio projektista: **9/10 pistettä**
+  - Sain käytettyä Jquery ja Bootstrappia, en saanut ajalla mitä oli jäljellä tehtyä API hommia AXIOS avulla, niin sen takia arvioisin tän projektin 8-9.
 
 ## Lähteet ja kiitokset
 
-Listaa kaikki projektissa käyttämäsi lähteet, tutoriaalit, kuvat ja koodiesimerkit.
-
-Jos käytit ChatGPT:tä, GitHub Copilotia tai muuta tekoälytyökalua, mainitse se tässä ja kerro lyhyesti, miten se tuki työskentelyäsi.
-
-- [Lähteen tai tutoriaalin nimi](https://example.com/)
-- [Kuvalähde](https://example.com/)
-- Käytetty tekoälytyökalu: ...
-  - Miten työkalua käytettiin: ...
-
-  ## Lisenssi
+## Lisenssi
 
 Tämä projekti on lisensoitu MIT-lisenssillä.
 
