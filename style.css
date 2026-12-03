@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+body {
+    text-align: center;
+    margin: 0;
+    font-family: "JetBrains Mono", monospace;
+    background-color: rgb(83, 83, 140);
+}
+
+img {
+    width: 80px;
+}
+
+h1 {
+    color: black;
+}
+
+.crossed {
+    text-decoration: line-through;
+}
