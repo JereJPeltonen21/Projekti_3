@@ -39,6 +39,7 @@ $(document).ready(function () {
         // Pelin nimi
         const $tdGame = $("<td>").text(game);
 
+        // Checkbox
         const $checkbox = $("<input>", {
             type: "checkbox",
             class: "form-check-input"
@@ -46,6 +47,7 @@ $(document).ready(function () {
 
         const $tdCheckbox = $("<td>").addClass("text-center").append($checkbox);
 
+        // Checkbox toiminnallisuus ja muuuttaa p elementin tyyliä
         $checkbox.on("change", function () {
 
             if ($(this).is(":checked")) {
@@ -55,20 +57,16 @@ $(document).ready(function () {
             }
         });
 
+        // Poisto nappi
         const $deleteButton = $("<button>", {
             type: "button",
             text: "X",
             class: "btn btn-danger btn-sm"
         });
 
-
-        // Poistaa rivin
-        $deleteButton.on("click", function () {
-            $tr.remove();
-        });
-
         const $tdDelete = $("<td>").addClass("text-center").append($deleteButton);
 
+        // Poistaa rivin
         $deleteButton.on("click", function () {
             $tr.remove();
         });
